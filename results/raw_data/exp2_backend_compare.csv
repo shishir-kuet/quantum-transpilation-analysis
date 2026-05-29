@@ -1,0 +1,4 @@
+backend,depth,gate_count,swap_count,cx_count
+linear,487,796,88,115
+ring,407,679,49,115
+star,375,533,44,115
