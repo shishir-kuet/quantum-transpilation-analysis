@@ -21,3 +21,12 @@ def calculate_fidelity(counts: dict, correct_outcomes: list[str]) -> float:
 
     correct = sum(counts.get(outcome, 0) for outcome in correct_outcomes)
     return correct / total
+
+
+def collect_metrics(circuit) -> dict:
+    return {
+        "depth": calculate_depth(circuit),
+        "gate_count": calculate_gate_count(circuit),
+        "cx_count": calculate_cx_count(circuit),
+        "swap_count": calculate_swap_count(circuit),
+    }
