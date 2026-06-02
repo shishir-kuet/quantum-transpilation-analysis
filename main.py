@@ -5,12 +5,11 @@ from experiments import (
     exp4_fidelity_analysis,
 )
 
-
 def _menu() -> str:
-    print("\nQuantum Transpilation Analysis")
-    print("1. Run Optimization Experiment")
-    print("2. Run Backend Comparison")
-    print("3. Run Noise Analysis")
+    print("\nHardware-Aware Quantum Circuit Benchmarking")
+    print("1. Run Optimization Benchmark")
+    print("2. Run Topology & Layout Benchmark")
+    print("3. Run Noise Sensitivity Analysis")
     print("4. Run Fidelity Analysis")
     print("5. Run All Experiments")
     print("0. Exit")
